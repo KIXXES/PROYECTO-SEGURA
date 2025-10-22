@@ -1,0 +1,7 @@
+{
+  "name": "Safe & Health Kids (S&HK) Dashboard",
+  "description": "A unified platform for parents to monitor the physical safety (location) and comprehensive health (medical and physiological) of their children.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
